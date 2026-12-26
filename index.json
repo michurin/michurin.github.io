@@ -199,7 +199,7 @@
       "desc": "jray is a CLI tool for exploring and inspecting JSON data. It flattens JSON into .path=value pairs and supports JSONL, nested JSON strings, base64-encoded JSON, timestamp and UUIDv7 parsing. It is useful for reviewing large, complex payloads and logs. It helps with preparing bug reports and issue descriptions.",
       "forks": 0,
       "lang": "Go",
-      "stars": 2
+      "stars": 3
     },
     "jslength": {
       "desc": "A tiny command-line utility that reports the length of a string exactly like JavaScript does",
@@ -247,6 +247,12 @@
       "desc": "Golang ngram index implementation",
       "forks": 0,
       "lang": "Go",
+      "stars": 1
+    },
+    "nimabus": {
+      "desc": "Web UI for viewing public bus data",
+      "forks": 0,
+      "lang": "CSS",
       "stars": 1
     },
     "pixiclock": {
