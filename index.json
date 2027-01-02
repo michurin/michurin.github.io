@@ -173,7 +173,7 @@
     },
     "hexglass": {
       "desc": "Tetris like puzzle game on the hexagonal board",
-      "forks": 2,
+      "forks": 3,
       "lang": "C++",
       "stars": 3
     },
